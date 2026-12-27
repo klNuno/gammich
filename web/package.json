@@ -17,25 +17,25 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.5.3",
-		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@sveltejs/adapter-static": "^4.0.2",
+		"@sveltejs/kit": "^3.7.0",
+		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^26.6.12",
-		"svelte": "^5.61.1",
-		"svelte-check": "^4.8.1",
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.2",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.4"
+		"vite": "^8.4.6"
 	},
 	"dependencies": {
 		"@fontsource/barlow": "^5.3.1",
 		"@fontsource/barlow-condensed": "^5.3.1",
-		"@lucide/svelte": "^1.94.0",
-		"bits-ui": "^2.24.1",
+		"@lucide/svelte": "^1.96.0",
+		"bits-ui": "^2.24.3",
 		"clsx": "^2.1.1",
 		"svelte-sonner": "^1.2.3",
 		"tailwind-merge": "^3.7.3",
-		"tailwind-variants": "^4.1.0"
+		"tailwind-variants": "^4.2.0"
 	}
 }
