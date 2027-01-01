@@ -25,7 +25,7 @@ ENV CGO_ENABLED=0
 RUN GOOS=$TARGETOS GOARCH=$TARGETARCH \
     go build -trimpath -ldflags="-s -w -X main.version=${VERSION}" -o /out/gammich ./cmd/gammich
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ffmpeg ca-certificates tini \
  && addgroup -S -g 1000 gammich && adduser -S -u 1000 -G gammich gammich \
  && mkdir -p /data /cache /videos \
